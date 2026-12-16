@@ -272,6 +272,10 @@ body,.stage,#panel-home,#panel-home .wrap,#panel-home.home{background:#fff!impor
 @media(max-width:600px){#panel-home #nav{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}#panel-home #nav a{min-height:clamp(100px,17vh,140px);padding-left:4px;padding-right:4px;font-size:12px}#panel-home #nav a .ti{width:clamp(40px,7vh,56px);height:clamp(40px,7vh,56px)}}
 @media(max-height:500px) and (min-width:601px){#panel-home #nav{grid-template-columns:repeat(6,minmax(0,1fr));gap:8px}#panel-home .wrap{gap:6px;padding-top:6px;padding-bottom:6px}#panel-home .cologo,#panel-home .territory .logo{display:none}#panel-home .title p.merchant{margin-top:2px;padding-top:3px;padding-bottom:3px}#panel-home .territory{margin-top:0;font-size:1.1rem}#panel-home #nav a{min-height:96px;padding:8px 4px;gap:6px;font-size:12px}#panel-home #nav a .ti{width:40px;height:40px}}
 </style>
+<style id="no-motion">
+/* landing page: no animation */
+#panel-home #nav a,#panel-home #nav a::before,#panel-home #nav a::after,#panel-home #nav *{animation:none!important}
+</style>
 <script id="fit-screen-js">
 document.addEventListener('DOMContentLoaded',function(){
   var p=document.getElementById('panel-home'),w=p&&p.querySelector('.wrap');
